@@ -1,0 +1,149 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6ff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header */
+header {
+  background: linear-gradient(90deg, #005bea, #00c6fb);
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+header h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 0.3rem 0.6rem;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: #ffffff;
+  color: #005bea;
+}
+
+/* Main Title */
+.main-title {
+  text-align: center;
+  margin-top: 2rem;
+  color: #005bea;
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.main-desc {
+  text-align: center;
+  margin: 1rem auto 2rem auto;
+  color: #555;
+  font-size: 1.1rem;
+  max-width: 700px;
+  padding: 0 1rem;
+}
+
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* selalu 2 kolom */
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto 3rem auto;
+  padding: 0 1rem;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  border-top: 6px solid #005bea;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.15);
+}
+
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: #005bea;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.card-desc {
+  color: #444;
+  font-size: 1rem;
+}
+
+/* Responsive text */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.3rem;
+  }
+  .main-title {
+    font-size: 1.6rem;
+  }
+  .main-desc {
+    font-size: 1rem;
+  }
+}
+
+/* Dropdown Menu */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background: #fff;
+  min-width: 180px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  z-index: 99;
+  border-radius: 8px;
+}
+
+.dropdown-content a {
+  color: #23235b;
+  padding: 10px 14px;
+  text-decoration: none;
+  display: block;
+  font-size: 1rem;
+}
+
+.dropdown-content a:hover {
+  background: #f0f0ff;
+  color: #23235b;
+}
+
+.dropdown:hover .dropdown-content {
+  display: block;
+}

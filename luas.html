@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Andrian - Luas Persegi</title>
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    main {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .rumus-box {
+      background: #f8faff;
+      padding: 20px;
+      border-radius: 15px;
+      display: inline-block;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      margin-top: 20px;
+      transition: transform 0.3s;
+    }
+
+    .rumus-box:hover {
+      transform: translateY(-5px);
+    }
+
+    input {
+      padding: 10px;
+      margin: 10px;
+      border-radius: 10px;
+      border: 1px solid #ccc;
+      width: 120px;
+      text-align: center;
+      font-size: 1em;
+    }
+
+    button {
+      background: #2575fc;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 1em;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #0056d6;
+    }
+
+    .hasil {
+      margin-top: 20px;
+      font-size: 1.2em;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .rumus {
+      font-size: 1.1em;
+      margin-bottom: 15px;
+      background: #eaf1ff;
+      padding: 10px;
+      border-radius: 10px;
+      display: inline-block;
+    }
+  </style>
+</head>
+
+<body>
+ <header>
+  <h1>Blog Andrian</h1>
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="jadwal.html">Jadwal Pelajaran</a>
+    <a href="syair.html">Syair Lagu</a>
+    
+    <div class="dropdown">
+      <a href="#">Menghitung ▾</a>
+      <div class="dropdown-content">
+        <a href="luas.html" class="active">Luas Persegi</a>
+        <a href="volume.html">Volume Kotak</a>
+      </div>
+    </div>
+    
+    <a href="tentang.html">Tentang Saya</a>
+  </nav>
+</header>
+
+  <main>
+    <div class="main-title">Menghitung Luas Persegi</div>
+    <div class="main-desc">Masukkan panjang sisi persegi untuk menghitung luasnya.</div>
+
+    <div class="rumus-box">
+      <div class="rumus">📘 Rumus: <b>L = S × S</b></div>
+      <label for="sisi">Masukkan panjang sisi (cm):</label><br>
+      <input type="number" id="sisi" placeholder="contoh: 5">
+      <br>
+      <button onclick="hitungLuas()">Hitung</button>
+
+      <div class="hasil" id="hasil"></div>
+    </div>
+  </main>
+
+  <script>
+    function hitungLuas() {
+      const sisi = document.getElementById("sisi").value;
+      const hasil = document.getElementById("hasil");
+
+      if (sisi === "" || sisi <= 0) {
+        hasil.innerHTML = "⚠️ Masukkan panjang sisi yang benar!";
+        hasil.style.color = "red";
+      } else {
+        const luas = sisi * sisi;
+        hasil.innerHTML = `✅ Luas persegi dengan sisi ${sisi} cm adalah <b>${luas} cm²</b>`;
+        hasil.style.color = "#333";
+      }
+    }
+  </script>
+</body>
+</html>
